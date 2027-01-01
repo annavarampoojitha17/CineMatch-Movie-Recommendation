@@ -559,7 +559,6 @@ st.markdown(
     """
     <div style="text-align:center; color:#c4b5fd;">
         <h3>🎬 CineMatch - Movie Recommendation System</h3>
-        <p>Built using Python | Streamlit | Machine Learning</p>
         <p>Discover. Explore. Enjoy Movies!</p>
     </div>
     """,
