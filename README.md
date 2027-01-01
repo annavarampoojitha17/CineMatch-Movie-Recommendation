@@ -74,8 +74,9 @@ The project uses the TMDB 5000 Movies and Credits datasets.
 
 ## 👩‍💻 Developed By
 
-**Annavaram Poojitha**
-CSE AIML Student
+Annavaram Poojitha
+
+B-tech CSE(AIML) 
 
 ## ⭐ Conclusion
 
